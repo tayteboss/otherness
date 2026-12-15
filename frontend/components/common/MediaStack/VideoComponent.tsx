@@ -1,3 +1,4 @@
+import { useAnalyticsAllowed } from '../../redesign/CookieConsent';
 import MuxPlayer from '@mux/mux-player-react/lazy';
 import styled from 'styled-components';
 import { MediaType } from '../../../shared/types/types';
@@ -84,6 +85,7 @@ type Props = {
 };
 
 const VideoComponent = (props: Props) => {
+	const analyticsAllowed = useAnalyticsAllowed();
 	const { data, inView, isPriority } = props;
 
 	const viewport = useViewportWidth();
@@ -121,6 +123,8 @@ const VideoComponent = (props: Props) => {
 			{playbackId && (
 				<Inner>
 					<MuxPlayer
+						disableTracking={!analyticsAllowed}
+						disableCookies
 						streamType="on-demand"
 						playbackId={playbackId}
 						autoPlay="muted"

@@ -1,3 +1,4 @@
+import { useAnalyticsAllowed } from '../../redesign/CookieConsent';
 import styled from 'styled-components';
 import LayoutWrapper from '../../common/LayoutWrapper';
 import useViewportWidth from '../../../hooks/useViewportWidth';
@@ -123,6 +124,7 @@ const PlayTrigger = styled.button`
 `;
 
 const OneVideo = (props: Props) => {
+	const analyticsAllowed = useAnalyticsAllowed();
 	const { oneVideo } = props;
 
 	const [isMuted, setIsMuted] = useState(true);
@@ -169,6 +171,8 @@ const OneVideo = (props: Props) => {
 									</PosterImageWrapper>
 								)}
 								<MuxPlayer
+									disableTracking={!analyticsAllowed}
+									disableCookies
 									streamType="on-demand"
 									playbackId={playbackId}
 									loop={true}

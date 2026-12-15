@@ -110,6 +110,16 @@ const { buildSeed } = require('./seed.cjs');
 		// solely of shell props or the explicitly approved changes below.
 		if (p === 'frontend/components/layout/Layout.tsx') continue;
 		let source = fs.readFileSync(`${root}/${p}`, 'utf8');
+		// Verify the consent gate separately, then compare all original player
+		// markup, playback settings and interactions to the preserved source.
+		if (source.includes('<MuxPlayer')) {
+			const gate = /(<MuxPlayer\n)\t+disableTracking=\{!analyticsAllowed\}\n\t+disableCookies\n/g;
+			assert.equal(source.match(gate)?.length, source.match(/<MuxPlayer/g).length, p);
+			source = source
+				.replace("import { useAnalyticsAllowed } from '../../redesign/CookieConsent';\n", '')
+				.replace('\tconst analyticsAllowed = useAnalyticsAllowed();\n', '')
+				.replace(gate, '$1');
+		}
 		// The CMS promotion adds current fields around the unchanged legacy schema.
 		if (p === 'studio/schemas/siteSettings.ts') {
 			source = source.split('\n// Keep every original field')[0].trimEnd() + '\n';

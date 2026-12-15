@@ -425,41 +425,41 @@
   dependencies:
     promise-worker-transferable "^1.0.4"
 
-"@mux/mux-player-react@^2.3.3":
-  version "2.3.3"
-  resolved "https://registry.npmjs.org/@mux/mux-player-react/-/mux-player-react-2.3.3.tgz"
-  integrity sha512-UzJUVKOtbmXR6zBfYvQdPgkOWXgf3tzqqWyrnj+/N+gKqbGFfs0ZV4vPFwrvICCijZiaahBS6tbIAQSPTIgugQ==
+"@mux/mux-player-react@2.9.1":
+  version "2.9.1"
+  resolved "https://registry.npmjs.org/@mux/mux-player-react/-/mux-player-react-2.9.1.tgz"
+  integrity sha512-1BpMs1J7P+d+/QCf9/mkTk/NPYR6sOskR4Ih0uFZjDAqNUN7/C9Q0FEJ6hF3sFXwAXo50RhnfCzsC5uYx3QHbA==
   dependencies:
-    "@mux/mux-player" "2.3.3"
-    "@mux/playback-core" "0.22.2"
+    "@mux/mux-player" "2.9.1"
+    "@mux/playback-core" "0.25.2"
     prop-types "^15.7.2"
 
-"@mux/mux-player@2.3.3":
-  version "2.3.3"
-  resolved "https://registry.npmjs.org/@mux/mux-player/-/mux-player-2.3.3.tgz"
-  integrity sha512-KBg44zL0iAGiiDx4hnY/VHcUDXXlKQqzkFIkUw1tjnyDYOvoT03dLyaZrcmRPRVCQ1RF4zAGujn1onJc4SktvA==
+"@mux/mux-player@2.9.1":
+  version "2.9.1"
+  resolved "https://registry.npmjs.org/@mux/mux-player/-/mux-player-2.9.1.tgz"
+  integrity sha512-TAyoUSPTV0IXWGMOknL6O+IeGSEJ8aS154DzyzqZgdd3zDJHM8JpkyNHgtowatMHT2lB6h+qMtWfp4u3ijpo2A==
   dependencies:
-    "@mux/mux-video" "0.17.3"
-    "@mux/playback-core" "0.22.2"
-    media-chrome "~2.2.5"
+    "@mux/mux-video" "0.20.2"
+    "@mux/playback-core" "0.25.2"
+    media-chrome "~3.2.5"
 
-"@mux/mux-video@0.17.3":
-  version "0.17.3"
-  resolved "https://registry.npmjs.org/@mux/mux-video/-/mux-video-0.17.3.tgz"
-  integrity sha512-KlbT0KCmIMjchk+/sV3OowWqqbGzAgSrtZLqFQnnWr/dqK5K72ixgIXpXiXxPda/Qoq2d2yuD6p1rN06mgf0LQ==
+"@mux/mux-video@0.20.2":
+  version "0.20.2"
+  resolved "https://registry.npmjs.org/@mux/mux-video/-/mux-video-0.20.2.tgz"
+  integrity sha512-CqkK9EZZWdQE4U62JKlmWDskirT+D9C4suh2tSqKb2CA/0S4ybbbrVWcCKF7xfadUacfKO1yPsOKbe46F6phVQ==
   dependencies:
-    "@mux/playback-core" "0.22.2"
-    castable-video "~1.0.6"
-    custom-media-element "~1.2.3"
-    media-tracks "~0.3.0"
+    "@mux/playback-core" "0.25.2"
+    castable-video "~1.0.9"
+    custom-media-element "~1.3.1"
+    media-tracks "~0.3.2"
 
-"@mux/playback-core@0.22.2":
-  version "0.22.2"
-  resolved "https://registry.npmjs.org/@mux/playback-core/-/playback-core-0.22.2.tgz"
-  integrity sha512-HCM4ASN4SQyWS+W0+Ee02RyfYu5AV11SmCZTFU78JWTaNsoiBHmK9D/BsT8A9iheEa6KS+0nNcnlCB3V6ivyZw==
+"@mux/playback-core@0.25.2":
+  version "0.25.2"
+  resolved "https://registry.npmjs.org/@mux/playback-core/-/playback-core-0.25.2.tgz"
+  integrity sha512-vrBbCgLHwmPpVxF0QGj+sXHUVXSxgDJJhVm8pxPXEkbw0vjPNHTXgAd/Ty6JA0vZ0ZjoQuAa17AxJ+c02JYeWQ==
   dependencies:
-    hls.js "~1.4.13"
-    mux-embed "~4.30.0"
+    hls.js "~1.5.11"
+    mux-embed "~5.2.0"
 
 "@next/bundle-analyzer@^15.4.6":
   version "15.4.6"
@@ -1391,12 +1391,12 @@ caniuse-lite@^1.0.30001579, caniuse-lite@^1.0.30001580:
   resolved "https://registry.npmjs.org/caniuse-lite/-/caniuse-lite-1.0.30001585.tgz"
   integrity sha512-yr2BWR1yLXQ8fMpdS/4ZZXpseBgE7o4g41x3a6AJOqZuOi+iE/WdJYAuZ6Y95i4Ohd2Y+9MzIWRR+uGABH4s3Q==
 
-castable-video@~1.0.6:
-  version "1.0.6"
-  resolved "https://registry.npmjs.org/castable-video/-/castable-video-1.0.6.tgz"
-  integrity sha512-Ykw2uL4ZQnqX0j9KF9ksbDpyc8I53mFMswCKW9yV5TrwpWkdNqRHLlcU85W30BIw61fgDjgm0Xh5G0rbcmv23g==
+castable-video@~1.0.9:
+  version "1.0.10"
+  resolved "https://registry.npmjs.org/castable-video/-/castable-video-1.0.10.tgz"
+  integrity sha512-tJgUv+8/zE191y8EKojvB0eKIyKA9obIttd6Wpdm6x2qBmuwZ7wDgzVCSmf5cN2v9jBiuu0s7O5poz8a8cFX/w==
   dependencies:
-    custom-media-element "~1.2.2"
+    custom-media-element "~1.3.2"
 
 chalk@^4.0.0:
   version "4.1.2"
@@ -1548,10 +1548,10 @@ csstype@^3.0.2:
   resolved "https://registry.npmjs.org/csstype/-/csstype-3.1.3.tgz"
   integrity sha512-M1uQkMl8rQK/szD0LNhtqxIPLpimGm8sOBwU7lLnCpSbTyY3yeU1Vc7l4KT5zT4s/yOxHH5O7tIuuLOCnLADRw==
 
-custom-media-element@~1.2.2, custom-media-element@~1.2.3:
-  version "1.2.3"
-  resolved "https://registry.npmjs.org/custom-media-element/-/custom-media-element-1.2.3.tgz"
-  integrity sha512-xr9Hbrslkjm1fapJP5hL98pySeZmNepBSefQS/XTxynamqPTfRBK5MnhReMOiAj8xvJApVPrVnlYxIrknay8jg==
+custom-media-element@~1.3.1, custom-media-element@~1.3.2:
+  version "1.3.3"
+  resolved "https://registry.npmjs.org/custom-media-element/-/custom-media-element-1.3.3.tgz"
+  integrity sha512-5Tenv3iLP8ZiLHcT0qSyfDPrqzkCMxczeLY7cTndbsMF7EkVgL/74a6hxNrn/F6RuD74TLK6R2r0GsmntTTtRg==
 
 damerau-levenshtein@^1.0.8:
   version "1.0.8"
@@ -2675,10 +2675,10 @@ hasown@^2.0.0, hasown@^2.0.2:
   dependencies:
     function-bind "^1.1.2"
 
-hls.js@~1.4.13:
-  version "1.4.14"
-  resolved "https://registry.npmjs.org/hls.js/-/hls.js-1.4.14.tgz"
-  integrity sha512-UppQjyvPVclg+6t2KY/Rv03h0+bA5u6zwqVoz4LAC/L0fgYmIaCD7ZCrwe8WI1Gv01be1XL0QFsRbSdIHV/Wbw==
+hls.js@~1.5.11:
+  version "1.5.20"
+  resolved "https://registry.npmjs.org/hls.js/-/hls.js-1.5.20.tgz"
+  integrity sha512-uu0VXUK52JhihhnN/MVVo1lvqNNuhoxkonqgO3IpjvQiGpJBdIXMGkofjQb/j9zvV7a1SW8U9g1FslWx/1HOiQ==
 
 hls.js@1.3.5:
   version "1.3.5"
@@ -3211,15 +3211,15 @@ math-intrinsics@^1.1.0:
   resolved "https://registry.npmjs.org/math-intrinsics/-/math-intrinsics-1.1.0.tgz"
   integrity sha512-/IXtbwEk5HTPyEwyKX6hGkYXxM9nbj64B+ilVJnC/R6B0pH5G4V3b0pVbL7DBj4tkhBAppbQUlf6F6Xl9LHu1g==
 
-media-chrome@~2.2.5:
-  version "2.2.5"
-  resolved "https://registry.npmjs.org/media-chrome/-/media-chrome-2.2.5.tgz"
-  integrity sha512-59peAYFlL9ZlFVkKJmIgIDNMkQr4nauYTwIQhLg3khmGfO6/25VNEI8Yn0aUMLb5IFB2gzjcPmfu1ktfOhQ8Ag==
+media-chrome@~3.2.5:
+  version "3.2.5"
+  resolved "https://registry.npmjs.org/media-chrome/-/media-chrome-3.2.5.tgz"
+  integrity sha512-tTsgS7x77Bn4p/wca/Si/7A+Q3z9DzKq0SOkroQvrNMXBVyQasMayDcsKg5Ur5NGsymZfttnJi7tXvVr/tPj8g==
 
-media-tracks@~0.3.0:
-  version "0.3.0"
-  resolved "https://registry.npmjs.org/media-tracks/-/media-tracks-0.3.0.tgz"
-  integrity sha512-kicD8eOFwe6nD7jn7iM/0yuLzWuo6abWHURYwY7NhxL1dBif+lt0on4rLTs6VhKwAEE/BjT3wr+0vn1w8SBpag==
+media-tracks@~0.3.2:
+  version "0.3.5"
+  resolved "https://registry.npmjs.org/media-tracks/-/media-tracks-0.3.5.tgz"
+  integrity sha512-l54rkKXlLBt3ob3zOLWHcnjvwUmX5bNEZ70igyapOZZC9imzqBmq1oz8p2roiV04KhjblFIi2hetLPF1oYVLRA==
 
 merge2@^1.3.0, merge2@^1.4.1:
   version "1.4.1"
@@ -3305,10 +3305,10 @@ ms@^2.1.1, ms@2.1.2:
   resolved "https://registry.npmjs.org/ms/-/ms-2.1.2.tgz"
   integrity sha512-sGkPx+VjMtmA6MX27oA4FBFELFCZZ4S4XqeGOXCv68tT+jb3vk/RyaKWP0PTKyWtmLSM0b+adUTEvbs1PEaH2w==
 
-mux-embed@~4.30.0:
-  version "4.30.0"
-  resolved "https://registry.npmjs.org/mux-embed/-/mux-embed-4.30.0.tgz"
-  integrity sha512-XAgAp4CEvsiZL26GbruzeG1g33OWyrzuskDMavXUxDufTxS0/AxAhwoTTRqEzEJS9vnZa/X9R2GV3xRX1XMp2w==
+mux-embed@~5.2.0:
+  version "5.2.1"
+  resolved "https://registry.npmjs.org/mux-embed/-/mux-embed-5.2.1.tgz"
+  integrity sha512-NukHw91xeEVDBeXVDBpi2BvXNix7gSuvdtyvOph5yR/ROn1hHbTlcYWoKQyCyJX9frsF00UROEul+S8wPzU3aQ==
 
 nanoevents@^9.0.0:
   version "9.0.0"

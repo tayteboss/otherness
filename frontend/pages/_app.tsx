@@ -6,7 +6,7 @@ import { ThemeProvider } from 'styled-components';
 import { useRouter } from 'next/router';
 import { AnimatePresence } from 'framer-motion';
 import { ReactLenis } from '@studio-freight/react-lenis';
-import { GoogleTagManager } from '@next/third-parties/google';
+import { CookieConsentProvider } from '../components/redesign/CookieConsent';
 import { ConsultationEmbed } from '../components/redesign/ConsultationLink';
 import Layout from '../components/layout';
 import { theme } from '../styles/theme';
@@ -72,28 +72,31 @@ const App = (props: Props) => {
 				}}
 			/>
 			<GlobalStyles />
-			<GoogleTagManager gtmId="G-5TXD8TLXKY" />
-			<ThemeProvider theme={theme}>
-				<ReactLenis root>
-					<AnimatePresence
-						mode="wait"
-						initial={false}
-						onExitComplete={handleExitComplete}
-					>
-						<Layout
-							key={routePath}
-							routePath={routePath}
-							settings={pageProps.redesignSettings || null}
+			<CookieConsentProvider>
+				<ThemeProvider theme={theme}>
+					<ReactLenis root>
+						<AnimatePresence
+							mode="wait"
+							initial={false}
+							onExitComplete={handleExitComplete}
 						>
-							<Component
-								{...pageProps}
-								pageTransitionVariants={pageTransitionVariants}
-							/>
-						</Layout>
-					</AnimatePresence>
-					<ConsultationEmbed />
-				</ReactLenis>
-			</ThemeProvider>
+							<Layout
+								key={routePath}
+								routePath={routePath}
+								settings={pageProps.redesignSettings || null}
+							>
+								<Component
+									{...pageProps}
+									pageTransitionVariants={
+										pageTransitionVariants
+									}
+								/>
+							</Layout>
+						</AnimatePresence>
+						<ConsultationEmbed />
+					</ReactLenis>
+				</ThemeProvider>
+			</CookieConsentProvider>
 		</>
 	);
 };

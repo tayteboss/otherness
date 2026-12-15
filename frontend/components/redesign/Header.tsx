@@ -276,6 +276,7 @@ export default function Header({
 					? 1
 					: 0
 				: Math.min(1, scroll / (height * 0.7));
+			header?.toggleAttribute('data-landing-nav', progress < 0.5);
 			const startWidth = mobile ? 174 : 226;
 			const endWidth = mobile
 				? Math.min(window.innerWidth - 48, 400)

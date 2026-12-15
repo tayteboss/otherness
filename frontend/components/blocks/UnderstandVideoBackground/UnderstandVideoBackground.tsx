@@ -1,3 +1,4 @@
+import { useAnalyticsAllowed } from '../../redesign/CookieConsent';
 import MuxPlayer from '@mux/mux-player-react';
 import styled from 'styled-components';
 
@@ -36,6 +37,7 @@ const Inner = styled.div`
 `;
 
 const UnderstandVideoBackground = (props: Props) => {
+	const analyticsAllowed = useAnalyticsAllowed();
 	const { data } = props;
 
 	return (
@@ -43,6 +45,8 @@ const UnderstandVideoBackground = (props: Props) => {
 			{data?.asset?.playbackId && (
 				<Inner>
 					<MuxPlayer
+						disableTracking={!analyticsAllowed}
+						disableCookies
 						streamType="on-demand"
 						playbackId={data.asset.playbackId}
 						autoPlay="muted"

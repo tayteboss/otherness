@@ -1,3 +1,4 @@
+import { useAnalyticsAllowed } from '../../redesign/CookieConsent';
 import styled from 'styled-components';
 import { MediaType } from '../../../shared/types/types';
 import useViewportWidth from '../../../hooks/useViewportWidth';
@@ -76,6 +77,7 @@ const wrapperVariants = {
 };
 
 const VideoWithControls = (props: Props) => {
+	const analyticsAllowed = useAnalyticsAllowed();
 	const { data } = props;
 
 	const [isMuted, setIsMuted] = useState(true);
@@ -121,6 +123,8 @@ const VideoWithControls = (props: Props) => {
 			{playbackId && (
 				<Inner>
 					<MuxPlayer
+						disableTracking={!analyticsAllowed}
+						disableCookies
 						streamType="on-demand"
 						playbackId={playbackId}
 						autoPlay="muted"

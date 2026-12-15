@@ -5,6 +5,7 @@ import type { RedesignSettings } from '../../lib/redesign/types';
 import Header from '../redesign/Header';
 import Footer from '../redesign/Footer';
 import MobileMenu from '../redesign/MobileMenu';
+import CookieBanner from '../redesign/CookieBanner';
 import { redesignTokens } from '../../styles/redesign';
 
 const Main = styled.main<{ $isWork: boolean }>`
@@ -70,9 +71,11 @@ export default function Layout({
 				onClose={closeMenu}
 				triggerRef={triggerRef}
 			/>
+			{!compactFooter && routePath !== '/privacy' && <CookieBanner />}
 			<Main $isWork={routePath === '/work' || routePath.startsWith('/work/')}>
 				{children}
 			</Main>
+			{compactFooter && <CookieBanner />}
 			<Footer
 				settings={settings}
 				compact={compactFooter}
